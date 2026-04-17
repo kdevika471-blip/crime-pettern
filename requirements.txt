@@ -1,0 +1,10 @@
+flask
+gunicorn
+pandas
+scikit-learn
+joblib
+numpy
+python-dotenv
+twilio
+werkzeug
+sqlite3

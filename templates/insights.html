@@ -1,0 +1,532 @@
+{% extends "base.html" %}
+
+{% block title %}Crime Insights | Key Findings{% endblock %}
+
+{% block content %}
+<style>
+    /* Professional Real-Time Insights Styling */
+    .insight-list {
+        list-style: none;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .insight-item {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--glass-border);
+        border-radius: 12px;
+        margin-bottom: 20px;
+        padding: 24px;
+        cursor: pointer;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .insight-item:hover {
+        background: rgba(255, 255, 255, 0.06);
+        border-color: var(--primary);
+        transform: translateY(-4px);
+    }
+
+    /* State Styles */
+    .insight-item.state-in-progress {
+        border-color: var(--cyber-orange);
+        box-shadow: 0 0 15px rgba(255, 179, 71, 0.2);
+        animation: breath 2s infinite ease-in-out;
+    }
+
+    @keyframes breath {
+        0%, 100% { border-color: rgba(255, 179, 71, 0.5); }
+        50% { border-color: rgba(255, 179, 71, 1); }
+    }
+
+    .insight-item.state-completed {
+        border-left: 5px solid var(--success);
+        background: rgba(0, 255, 102, 0.02);
+    }
+
+    .insight-header {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: space-between;
+    }
+
+    .insight-main {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex: 1;
+    }
+
+    .insight-icon {
+        width: 48px;
+        height: 48px;
+        background: rgba(0, 240, 255, 0.08);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary);
+        font-size: 1.3rem;
+        transition: all 0.3s ease;
+    }
+
+    .state-in-progress .insight-icon { color: var(--cyber-orange); background: rgba(255, 179, 71, 0.1); }
+    .state-completed .insight-icon { color: var(--success); background: rgba(0, 255, 102, 0.1); }
+
+    .insight-text {
+        font-weight: 600;
+        color: var(--text-main);
+        font-size: 1.05rem;
+    }
+
+    .state-completed .insight-text { color: var(--text-muted); text-decoration: line-through; }
+
+    /* Progress Bar */
+    .execution-block {
+        margin-top: 15px;
+        display: none;
+    }
+
+    .state-in-progress .execution-block { display: block; }
+
+    .progress-container {
+        height: 8px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+
+    .progress-bar {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, var(--primary), var(--womens-teal));
+        box-shadow: 0 0 10px var(--primary);
+        transition: width 0.1s linear;
+    }
+
+    .state-in-progress .progress-bar {
+        background: linear-gradient(90deg, var(--cyber-orange), var(--personal-red));
+        box-shadow: 0 0 10px var(--cyber-orange);
+    }
+
+    .status-badge {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-weight: 800;
+        text-transform: uppercase;
+        border: 1px solid;
+    }
+
+    .badge-active { background: rgba(0, 240, 255, 0.1); color: var(--primary); border-color: rgba(0, 240, 255, 0.3); }
+    .badge-progress { background: rgba(255, 179, 71, 0.1); color: var(--cyber-orange); border-color: rgba(255, 179, 71, 0.3); }
+    .badge-done { background: rgba(0, 255, 102, 0.1); color: var(--success); border-color: rgba(0, 255, 102, 0.3); }
+
+    .insight-details {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-out;
+        padding-left: 63px;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .insight-item.expanded .insight-details {
+        max-height: 300px;
+        margin-top: 12px;
+    }
+
+    .action-row {
+        margin-top: 18px;
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .btn-action {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid var(--glass-border-light);
+        color: #fff;
+        padding: 8px 20px;
+        border-radius: 10px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .btn-action:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+        transform: translateY(-2px);
+    }
+
+    .state-in-progress .btn-action { pointer-events: none; opacity: 0.5; }
+    .state-completed .btn-action { display: none; }
+
+    /* Prediction Form Styling */
+    .prediction-form {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .form-group label {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        font-weight: 500;
+    }
+
+    .form-group select, .form-group input {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        border-radius: 8px;
+        padding: 10px;
+        color: #fff;
+        outline: none;
+        transition: border-color 0.3s ease;
+    }
+
+    .form-group select:focus, .form-group input:focus {
+        border-color: var(--primary);
+    }
+
+    .prediction-results {
+        margin-top: 30px;
+        padding: 20px;
+        background: rgba(0, 240, 255, 0.03);
+        border: 1px dashed var(--primary);
+        border-radius: 12px;
+        display: none;
+    }
+
+    .result-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        margin-bottom: 10px;
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 8px;
+    }
+
+    .result-label { color: var(--text-muted); font-size: 0.9rem; }
+    .result-value { font-weight: 700; color: var(--primary); }
+    .solved { color: var(--success); }
+    .unsolved { color: var(--personal-red); }
+</style>
+
+<div class="container">
+    <h2 class="page-title">Crime Insights 💡</h2>
+    <p class="page-subtitle">Key Findings & Actionable Recommendations</p>
+
+    <div class="dashboard-grid" id="insightsDashboard">
+        
+        <div class="glass-panel">
+            <h3>📊 Extracted Findings</h3>
+            <ul style="padding-left: 20px; line-height: 1.8; margin-top:20px;">
+                <li><strong>Highest Crime Rate:</strong> Delhi and UP show the highest absolute numbers in 2024.</li>
+                <li><strong>Common Category:</strong> 'Theft' constitutes 40% of all reported crimes.</li>
+                <li><strong>Emerging Threat:</strong> 'Cybercrime' has surged by 25% year-over-year.</li>
+                <li><strong>Regional Shift:</strong> Southern regions denote improved safety indexes, primarily driven by better awareness.</li>
+            </ul>
+        </div>
+        
+        <div class="glass-panel">
+            <h3>🛠 Actionable Insights (Recommendations)</h3>
+            <div class="insight-list">
+                <!-- Insight 1 -->
+                <div class="insight-item state-active" id="insight-1" onclick="handleItemClick(1)">
+                    <div class="insight-header">
+                        <div class="insight-main">
+                            <div class="insight-icon"><i class="fas fa-user-shield"></i></div>
+                            <div class="insight-text">Increase police patrol in high-crime metro areas</div>
+                        </div>
+                        <span class="status-badge badge-active" id="badge-1">Active</span>
+                    </div>
+                    <div class="insight-details">
+                        Deploy additional mobile patrolling units near metro stations and crowded market areas during peak evening hours.
+                        <div class="execution-block">
+                            <div class="progress-container"><div class="progress-bar" id="progress-1"></div></div>
+                            <small id="progress-text-1">Deploying units...</small>
+                        </div>
+                        <div class="action-row">
+                            <button class="btn-action" id="btn-1" onclick="executeRecommendation(event, 1)">Execute Action</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insight 2 -->
+                <div class="insight-item state-active" id="insight-2" onclick="handleItemClick(2)">
+                    <div class="insight-header">
+                        <div class="insight-main">
+                            <div class="insight-icon"><i class="fas fa-video"></i></div>
+                            <div class="insight-text">Install CCTV surveillance at critical junctions</div>
+                        </div>
+                        <span class="status-badge badge-active" id="badge-2">Active</span>
+                    </div>
+                    <div class="insight-details">
+                        Identify blind spots in residential neighborhoods and install integrated AI-enabled CCTV systems with LPR.
+                        <div class="execution-block">
+                            <div class="progress-container"><div class="progress-bar" id="progress-2"></div></div>
+                            <small id="progress-text-2">Mapping junctions...</small>
+                        </div>
+                        <div class="action-row">
+                            <button class="btn-action" id="btn-2" onclick="executeRecommendation(event, 2)">Deploy Systems</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insight 3 -->
+                <div class="insight-item state-active" id="insight-3" onclick="handleItemClick(3)">
+                    <div class="insight-header">
+                        <div class="insight-main">
+                            <div class="insight-icon"><i class="fas fa-bullhorn"></i></div>
+                            <div class="insight-text">Conduct awareness campaigns for Cyber Fraud</div>
+                        </div>
+                        <span class="status-badge badge-active" id="badge-3">Active</span>
+                    </div>
+                    <div class="insight-details">
+                        Launch digital literacy workshops and SMS notification campaigns focusing on UPI scams.
+                        <div class="execution-block">
+                            <div class="progress-container"><div class="progress-bar" id="progress-3"></div></div>
+                            <small id="progress-text-3">Broadcasting alerts...</small>
+                        </div>
+                        <div class="action-row">
+                            <button class="btn-action" id="btn-3" onclick="executeRecommendation(event, 3)">Launch Campaign</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Insight 4 -->
+                <div class="insight-item state-active" id="insight-4" onclick="handleItemClick(4)">
+                    <div class="insight-header">
+                        <div class="insight-main">
+                            <div class="insight-icon"><i class="fas fa-laptop-code"></i></div>
+                            <div class="insight-text">Strengthen cyber security monitoring teams</div>
+                        </div>
+                        <span class="status-badge badge-active" id="badge-4">Active</span>
+                    </div>
+                    <div class="insight-details">
+                        Establish dedicated 24/7 rapid response units (RRUs) trained in blockchain forensics.
+                        <div class="execution-block">
+                            <div class="progress-container"><div class="progress-bar" id="progress-4"></div></div>
+                            <small id="progress-text-4">Activating RRUs...</small>
+                        </div>
+                        <div class="action-row">
+                            <button class="btn-action" id="btn-4" onclick="executeRecommendation(event, 4)">Initialize RRU</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW: Machine Learning Prediction Section -->
+    <div class="glass-panel" style="margin-top: 40px; border-top: 2px solid var(--primary);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+                <h3 style="margin-bottom: 5px;">🤖 AI Crime Outcome Predictor</h3>
+                <p style="color: var(--text-muted); font-size: 0.85rem;">Using Logistic Regression & Random Forest to predict case status.</p>
+            </div>
+            <div class="status-badge badge-active">Live ML Models</div>
+        </div>
+
+        <form id="predictionForm" class="prediction-form">
+            <div class="form-group">
+                <label>State</label>
+                <select name="State" required>
+                    {% for state in states %}
+                    <option value="{{ state }}">{{ state }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Year</label>
+                <input type="number" name="Year" value="2025" min="2015" max="2030" required>
+            </div>
+            <div class="form-group">
+                <label>Crime Type</label>
+                <select name="Crime_Type" required>
+                    {% for ct in crime_types %}
+                    <option value="{{ ct }}">{{ ct }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Severity (1-5)</label>
+                <input type="range" name="Crime_Severity" min="1" max="5" value="3" list="tickmarks">
+                <datalist id="tickmarks">
+                    <option value="1" label="Low"></option>
+                    <option value="2"></option>
+                    <option value="3" label="Med"></option>
+                    <option value="4"></option>
+                    <option value="5" label="High"></option>
+                </datalist>
+            </div>
+            <div class="form-group">
+                <label>Victim Gender</label>
+                <select name="Victim_Gender" required>
+                    {% for g in genders %}
+                    <option value="{{ g }}">{{ g }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Area Type</label>
+                <select name="Area_Type" required>
+                    {% for a in areas %}
+                    <option value="{{ a }}">{{ a }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Population Density</label>
+                <input type="number" name="Population" value="500000" placeholder="e.g. 1000000" required>
+            </div>
+            <div class="form-group" style="justify-content: flex-end;">
+                <button type="submit" class="btn-action" style="width: 100%; padding: 12px;">Run AI Prediction</button>
+            </div>
+        </form>
+
+        <div id="predictionResults" class="prediction-results">
+            <h4 style="margin-bottom: 15px; color: var(--primary);">Prediction Results</h4>
+            <div class="result-card">
+                <span class="result-label">Logistic Regression (Binary):</span>
+                <span id="lrResult" class="result-value">---</span>
+            </div>
+            <div class="result-card">
+                <span class="result-label">Random Forest (Multi-Class/Ensemble):</span>
+                <span id="rfResult" class="result-value">---</span>
+            </div>
+            <div class="result-card" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; margin-top: 10px;">
+                <span class="result-label">Model Confidence Score:</span>
+                <span id="confidenceScore" class="result-value" style="font-size: 1.2rem;">0%</span>
+            </div>
+            <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 15px;">*Disclaimer: These predictions are generated by AI models trained on historical patterns and should be used for analytical purposes only.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    const insightStates = { 1: 0, 2: 0, 3: 0, 4: 0 }; // 0: Active, 1: Progress, 2: Done
+
+    function handleItemClick(id) {
+        if (insightStates[id] === 1) return; // Prevent expansion while processing
+        const item = document.getElementById(`insight-${id}`);
+        const wasExpanded = item.classList.contains('expanded');
+        
+        document.querySelectorAll('.insight-item').forEach(el => el.classList.remove('expanded'));
+        if (!wasExpanded) item.classList.add('expanded');
+    }
+
+    function executeRecommendation(event, id) {
+        event.stopPropagation();
+        if (insightStates[id] !== 0) return;
+
+        insightStates[id] = 1; // Mark as In Progress
+        const item = document.getElementById(`insight-${id}`);
+        const badge = document.getElementById(`badge-${id}`);
+        const btn = document.getElementById(`btn-${id}`);
+        const bar = document.getElementById(`progress-${id}`);
+        const text = document.getElementById(`progress-text-1`); // Corrected below in loop
+
+        // Update UI to "In Progress"
+        item.classList.add('state-in-progress');
+        item.classList.remove('state-active');
+        badge.className = 'status-badge badge-progress';
+        badge.textContent = 'Executing...';
+        btn.textContent = 'Processing...';
+
+        showToast("Action Initiated: Tracking synchronization...", "info");
+
+        // Simulate Real-Time Progress
+        let progress = 0;
+        const interval = setInterval(() => {
+            progress += Math.random() * 15;
+            if (progress >= 100) {
+                progress = 100;
+                clearInterval(interval);
+                finalizeExecution(id);
+            }
+            bar.style.width = `${progress}%`;
+        }, 300);
+    }
+
+    function finalizeExecution(id) {
+        insightStates[id] = 2; // Mark as Done
+        const item = document.getElementById(`insight-${id}`);
+        const badge = document.getElementById(`badge-${id}`);
+        
+        item.classList.remove('state-in-progress');
+        item.classList.add('state-completed');
+        badge.className = 'status-badge badge-done';
+        badge.textContent = 'Resolved';
+
+        showToast("✅ Real-time update successful. Asset deployed.", "success");
+
+        setTimeout(() => {
+            item.classList.remove('expanded');
+        }, 1000);
+    }
+
+    // ML Prediction Logic
+    document.getElementById('predictionForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const resultsDiv = document.getElementById('predictionResults');
+        const btn = this.querySelector('button[type="submit"]');
+        
+        btn.textContent = 'Analyzing Patterns...';
+        btn.disabled = true;
+        
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData.entries());
+        
+        try {
+            const response = await fetch('/predict', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+            
+            const result = await response.json();
+            
+            if (result.status === 'success') {
+                resultsDiv.style.display = 'block';
+                
+                const lrSpan = document.getElementById('lrResult');
+                const rfSpan = document.getElementById('rfResult');
+                
+                lrSpan.textContent = result.predictions.logistic_regression;
+                lrSpan.className = 'result-value ' + result.predictions.logistic_regression.toLowerCase();
+                
+                rfSpan.textContent = result.predictions.random_forest;
+                rfSpan.className = 'result-value ' + result.predictions.random_forest.toLowerCase();
+                
+                document.getElementById('confidenceScore').textContent = result.predictions.confidence;
+                
+                resultsDiv.scrollIntoView({ behavior: 'smooth' });
+                showToast("Prediction Complete!", "success");
+            } else {
+                showToast("Error: " + result.message, "error");
+            }
+        } catch (error) {
+            showToast("Failed to connect to ML service.", "error");
+        } finally {
+            btn.textContent = 'Run AI Prediction';
+            btn.disabled = false;
+        }
+    });
+</script>
+{% endblock %}

@@ -1,0 +1,249 @@
+{% extends "base.html" %}
+
+{% block title %}Safety Awareness{% endblock %}
+
+{% block content %}
+<style>
+    :root {
+        --personal-red: #FF4B5C;
+        --cyber-orange: #FFB347;
+        --womens-teal: #00D2D3;
+        --child-purple: #A29BFE;
+        --dark-bg: #121212;
+        --card-bg: #1a1a1a;
+    }
+
+    .container {
+        max-width: 100%;
+        margin: 0;
+        padding: 40px 30px;
+    }
+
+    .header-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .header-section h2 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #fff;
+    }
+
+    .back-btn {
+        background: #252525;
+        border: none;
+        color: #fff;
+        padding: 8px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 0.9rem;
+    }
+
+    .awareness-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .awareness-card {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        min-height: 220px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        background-size: cover;
+        background-position: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .awareness-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.8) 100%);
+        z-index: 1;
+    }
+
+    .awareness-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .card-content {
+        position: relative;
+        z-index: 2;
+    }
+
+    .tag {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 30px;
+        font-size: 0.7rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+    }
+
+    .tag-personal { background-color: var(--personal-red); color: #fff; }
+    .tag-cyber { background-color: var(--cyber-orange); color: #000; }
+    .tag-womens { background-color: var(--womens-teal); color: #000; }
+    .tag-child { background-color: var(--child-purple); color: #000; }
+
+    .card-title {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 10px;
+        line-height: 1.2;
+    }
+
+    .card-desc {
+        font-size: 0.95rem;
+        color: rgba(255, 255, 255, 0.8);
+        line-height: 1.5;
+        max-width: 90%;
+    }
+
+    /* Helpline Box */
+    .helpline-panel {
+        background: #181818;
+        border-radius: 20px;
+        padding: 25px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .helpline-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .helpline-header i {
+        color: var(--personal-red);
+        font-size: 1.2rem;
+    }
+
+    .helpline-header h3 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #fff;
+    }
+
+    .helpline-list {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .helpline-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
+    }
+
+    .helpline-name {
+        color: #fff;
+        font-size: 1rem;
+    }
+
+    .helpline-number {
+        color: var(--personal-red);
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+        .card-title { font-size: 1.2rem; }
+        .card-desc { font-size: 0.85rem; }
+    }
+</style>
+
+<div class="container">
+    <div class="header-section">
+        <h2>Safety Awareness</h2>
+        <button class="back-btn" onclick="history.back()">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+    </div>
+
+    <div class="awareness-cards">
+        <!-- Personal Safety Card -->
+        <div class="awareness-card" style="background-image: url('{{ url_for('static', filename='images/personal_safety.png') }}')">
+            <div class="card-content">
+                <span class="tag tag-personal">Personal Safety</span>
+                <h3 class="card-title">Stay Aware of Your Surroundings</h3>
+                <p class="card-desc">Always be conscious of people and activities around you. Avoid isolated areas, especially at night. Share your location with a trusted contact when traveling alone.</p>
+            </div>
+        </div>
+
+        <!-- Cyber Safety Card -->
+        <div class="awareness-card" style="background-image: url('{{ url_for('static', filename='images/cyber_safety.png') }}')">
+            <div class="card-content">
+                <span class="tag tag-cyber">Cyber Safety</span>
+                <h3 class="card-title">Protect Yourself from Cyber Fraud</h3>
+                <p class="card-desc">Never share OTPs or bank details. Verify caller identity before sharing personal information. Use two-factor authentication on all accounts. Report suspicious emails and messages.</p>
+            </div>
+        </div>
+
+        <!-- Women's Safety Card -->
+        <div class="awareness-card" style="background-image: url('{{ url_for('static', filename='images/womens_safety.png') }}')">
+            <div class="card-content">
+                <span class="tag tag-womens">Women's Safety</span>
+                <h3 class="card-title">Emergency Resources for Women</h3>
+                <p class="card-desc">Save emergency numbers: 112 (Police), 1091 (Women Helpline), 181 (Domestic Abuse). Use this app's SOS feature for instant location-sharing alerts.</p>
+            </div>
+        </div>
+
+        <!-- Child Safety Card -->
+        <div class="awareness-card" style="background-image: url('{{ url_for('static', filename='images/child_safety.png') }}')">
+            <div class="card-content">
+                <span class="tag tag-child">Child Safety</span>
+                <h3 class="card-title">Protecting Children from Crime</h3>
+                <p class="card-desc">Teach children about "good touch, bad touch." Monitor their online activity. Ensure they know their parents' contact numbers. Report any suspicious behavior near schools.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Helpline Panel -->
+    <div class="helpline-panel">
+        <div class="helpline-header">
+            <i class="fas fa-phone-alt"></i>
+            <h3>Emergency Helplines</h3>
+        </div>
+        <div class="helpline-list">
+            <div class="helpline-item">
+                <span class="helpline-name">Police</span>
+                <span class="helpline-number">112</span>
+            </div>
+            <div class="helpline-item">
+                <span class="helpline-name">Women Helpline</span>
+                <span class="helpline-number">1091</span>
+            </div>
+            <div class="helpline-item">
+                <span class="helpline-name">Child Helpline</span>
+                <span class="helpline-number">1098</span>
+            </div>
+            <div class="helpline-item">
+                <span class="helpline-name">Domestic Abuse</span>
+                <span class="helpline-number">181</span>
+            </div>
+            <div class="helpline-item">
+                <span class="helpline-name">Cyber Crime</span>
+                <span class="helpline-number">1930</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

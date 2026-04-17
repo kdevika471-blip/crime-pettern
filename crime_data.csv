@@ -1,0 +1,1001 @@
+State,Year,Crime_Type,Crime_Severity,Victim_Gender,Area_Type,Population,Case_Status
+Gujarat,2025,Assault,4,Female,Urban,789660,0
+Maharashtra,2025,Burglary,3,Male,Urban,1577726,1
+Rajasthan,2022,Assault,2,Child,Semi-Urban,364174,1
+Tamil Nadu,2021,Kidnapping,2,Female,Semi-Urban,1865650,0
+Kerala,2021,Drug Offense,5,Female,Semi-Urban,1929920,1
+Gujarat,2023,Burglary,4,Female,Urban,1966024,1
+Tamil Nadu,2021,Assault,4,Child,Semi-Urban,1208084,0
+Uttar Pradesh,2025,Kidnapping,5,Male,Semi-Urban,252684,0
+Odisha,2020,Assault,2,Female,Urban,905729,1
+Gujarat,2025,Fraud,2,Senior Citizen,Rural,576130,1
+Uttar Pradesh,2024,Drug Offense,3,Male,Rural,1414487,1
+Karnataka,2021,Theft,1,Female,Urban,1562022,0
+Rajasthan,2021,Murder,5,Male,Semi-Urban,1519496,0
+Maharashtra,2025,Assault,2,Child,Rural,1167758,0
+Tamil Nadu,2021,Burglary,3,Male,Semi-Urban,612909,1
+Gujarat,2025,Theft,1,Senior Citizen,Urban,1647706,1
+Rajasthan,2022,Drug Offense,3,Female,Semi-Urban,978453,0
+Tamil Nadu,2022,Burglary,3,Senior Citizen,Semi-Urban,1896082,0
+Kerala,2025,Assault,1,Female,Urban,1780212,1
+Odisha,2021,Robbery,1,Female,Urban,1364695,1
+Rajasthan,2021,Robbery,2,Male,Rural,1773285,0
+Gujarat,2025,Domestic Violence,3,Child,Rural,1686653,1
+Tamil Nadu,2025,Kidnapping,1,Female,Semi-Urban,1752112,0
+Rajasthan,2024,Assault,5,Female,Urban,1767795,1
+Karnataka,2023,Murder,5,Senior Citizen,Semi-Urban,650405,0
+Kerala,2020,Fraud,1,Senior Citizen,Semi-Urban,516962,1
+Maharashtra,2020,Theft,5,Female,Urban,164476,1
+Haryana,2025,Burglary,2,Senior Citizen,Urban,823941,0
+Kerala,2020,Fraud,2,Child,Urban,1168409,1
+Tamil Nadu,2023,Robbery,5,Child,Semi-Urban,1497280,1
+Odisha,2024,Burglary,5,Child,Urban,1248656,0
+Delhi,2020,Domestic Violence,3,Male,Rural,503874,0
+Tamil Nadu,2021,Assault,3,Child,Rural,627916,1
+Haryana,2025,Kidnapping,3,Male,Urban,858954,1
+Gujarat,2020,Cyber Crime,5,Senior Citizen,Semi-Urban,590501,1
+Uttar Pradesh,2022,Murder,1,Child,Rural,120438,0
+Kerala,2025,Drug Offense,3,Senior Citizen,Semi-Urban,1898587,1
+Kerala,2020,Domestic Violence,5,Senior Citizen,Rural,625765,0
+Tamil Nadu,2021,Assault,4,Senior Citizen,Rural,1096238,1
+Gujarat,2020,Cyber Crime,1,Male,Rural,1401799,1
+Odisha,2020,Kidnapping,2,Senior Citizen,Urban,642729,1
+Kerala,2020,Murder,4,Female,Semi-Urban,1828072,1
+Kerala,2024,Domestic Violence,3,Female,Urban,531602,1
+Karnataka,2020,Fraud,1,Male,Semi-Urban,1038332,1
+Rajasthan,2023,Murder,3,Male,Rural,475117,1
+Kerala,2020,Robbery,1,Child,Rural,652863,0
+Karnataka,2020,Cyber Crime,5,Senior Citizen,Urban,1107748,0
+Maharashtra,2023,Murder,4,Male,Rural,1872567,1
+Delhi,2020,Fraud,3,Female,Semi-Urban,212873,0
+Kerala,2020,Burglary,5,Female,Rural,1721590,0
+Kerala,2023,Fraud,5,Female,Rural,609171,0
+Rajasthan,2025,Fraud,5,Child,Rural,292218,1
+Karnataka,2023,Kidnapping,5,Male,Urban,1523318,1
+Karnataka,2024,Cyber Crime,5,Male,Urban,1671716,0
+Gujarat,2025,Theft,3,Male,Semi-Urban,562022,1
+Kerala,2021,Burglary,2,Child,Rural,1807365,0
+Delhi,2024,Assault,2,Senior Citizen,Urban,408731,1
+Rajasthan,2025,Murder,1,Child,Urban,770478,1
+Rajasthan,2024,Drug Offense,3,Male,Rural,758979,0
+Uttar Pradesh,2024,Cyber Crime,2,Senior Citizen,Semi-Urban,1063019,1
+Rajasthan,2023,Drug Offense,5,Male,Semi-Urban,958208,1
+Rajasthan,2022,Murder,4,Female,Urban,192378,1
+Haryana,2021,Domestic Violence,5,Child,Urban,630031,1
+Uttar Pradesh,2024,Robbery,2,Male,Semi-Urban,1127621,0
+Gujarat,2021,Cyber Crime,2,Senior Citizen,Rural,1135696,0
+Kerala,2021,Kidnapping,1,Male,Urban,1639587,0
+Haryana,2021,Kidnapping,3,Female,Semi-Urban,1431030,1
+Karnataka,2024,Cyber Crime,4,Senior Citizen,Rural,1400310,1
+Rajasthan,2021,Cyber Crime,5,Senior Citizen,Urban,169842,1
+Haryana,2025,Drug Offense,5,Senior Citizen,Semi-Urban,1943945,1
+Odisha,2020,Kidnapping,5,Female,Rural,689997,1
+Tamil Nadu,2021,Burglary,1,Senior Citizen,Semi-Urban,1579517,1
+Delhi,2020,Domestic Violence,3,Senior Citizen,Urban,1874268,1
+Gujarat,2021,Theft,2,Senior Citizen,Urban,752249,1
+Maharashtra,2023,Kidnapping,1,Male,Urban,217227,1
+Karnataka,2025,Murder,4,Male,Rural,1230045,1
+Karnataka,2020,Theft,3,Male,Semi-Urban,658941,0
+Gujarat,2021,Fraud,4,Female,Urban,114812,1
+Karnataka,2025,Assault,5,Male,Semi-Urban,704930,0
+Kerala,2022,Drug Offense,4,Male,Urban,279701,1
+Haryana,2025,Murder,2,Child,Urban,301174,1
+Odisha,2024,Robbery,5,Female,Urban,243269,1
+Haryana,2021,Domestic Violence,3,Senior Citizen,Urban,509856,1
+Karnataka,2022,Robbery,2,Male,Semi-Urban,135113,0
+Uttar Pradesh,2021,Fraud,3,Female,Rural,1157436,0
+Haryana,2023,Burglary,4,Child,Urban,433799,0
+Maharashtra,2025,Drug Offense,1,Female,Urban,1016879,1
+Karnataka,2020,Murder,3,Child,Rural,1329129,0
+Delhi,2023,Cyber Crime,2,Child,Urban,1413951,1
+Haryana,2022,Burglary,5,Senior Citizen,Semi-Urban,1304550,1
+Karnataka,2024,Robbery,1,Child,Semi-Urban,288568,1
+Delhi,2021,Theft,1,Child,Semi-Urban,699087,0
+Tamil Nadu,2023,Drug Offense,4,Senior Citizen,Semi-Urban,971289,0
+Delhi,2020,Drug Offense,3,Senior Citizen,Urban,912374,0
+Rajasthan,2024,Kidnapping,2,Male,Rural,1570107,1
+Maharashtra,2023,Domestic Violence,2,Child,Rural,1695896,1
+Karnataka,2021,Assault,5,Senior Citizen,Semi-Urban,731131,1
+Tamil Nadu,2022,Murder,1,Male,Rural,904576,0
+Maharashtra,2022,Murder,3,Senior Citizen,Rural,268825,0
+Rajasthan,2023,Drug Offense,5,Senior Citizen,Rural,1854103,1
+Gujarat,2024,Assault,1,Male,Semi-Urban,761073,1
+Tamil Nadu,2023,Drug Offense,1,Female,Semi-Urban,345183,1
+Tamil Nadu,2021,Cyber Crime,1,Senior Citizen,Rural,981912,0
+Haryana,2022,Assault,2,Male,Urban,1852337,1
+Delhi,2020,Fraud,3,Child,Semi-Urban,1392597,0
+Rajasthan,2023,Murder,2,Child,Rural,443186,0
+Gujarat,2023,Theft,5,Female,Urban,882161,0
+Maharashtra,2020,Domestic Violence,4,Child,Semi-Urban,924629,0
+Kerala,2023,Assault,3,Male,Rural,568554,0
+Rajasthan,2024,Burglary,3,Senior Citizen,Rural,566645,1
+Kerala,2022,Cyber Crime,2,Child,Rural,1541534,0
+Tamil Nadu,2020,Robbery,2,Child,Semi-Urban,1885118,1
+Uttar Pradesh,2020,Domestic Violence,4,Senior Citizen,Urban,655093,1
+Delhi,2022,Murder,1,Female,Rural,1945110,1
+Gujarat,2023,Drug Offense,4,Male,Urban,1113096,1
+Gujarat,2025,Fraud,2,Child,Semi-Urban,623734,1
+Rajasthan,2022,Drug Offense,2,Child,Semi-Urban,1690626,1
+Odisha,2022,Burglary,4,Senior Citizen,Semi-Urban,1216150,0
+Uttar Pradesh,2023,Theft,2,Female,Urban,995249,1
+Uttar Pradesh,2024,Domestic Violence,5,Male,Semi-Urban,1714614,1
+Haryana,2024,Robbery,3,Female,Urban,342951,1
+Uttar Pradesh,2022,Theft,2,Senior Citizen,Rural,358840,1
+Haryana,2024,Theft,3,Senior Citizen,Semi-Urban,1539890,0
+Tamil Nadu,2023,Kidnapping,4,Female,Rural,446638,0
+Kerala,2025,Burglary,2,Senior Citizen,Semi-Urban,1921045,1
+Uttar Pradesh,2025,Cyber Crime,3,Male,Urban,1880511,0
+Delhi,2024,Fraud,4,Male,Semi-Urban,502713,1
+Delhi,2022,Fraud,4,Child,Semi-Urban,982383,0
+Karnataka,2021,Kidnapping,1,Senior Citizen,Urban,1282977,1
+Tamil Nadu,2023,Fraud,2,Child,Rural,1571727,0
+Uttar Pradesh,2023,Theft,4,Male,Semi-Urban,466141,0
+Kerala,2020,Fraud,4,Male,Semi-Urban,890067,1
+Rajasthan,2024,Assault,2,Female,Semi-Urban,1481218,1
+Maharashtra,2022,Drug Offense,5,Female,Rural,1273681,1
+Delhi,2024,Murder,2,Male,Rural,1719452,0
+Delhi,2023,Domestic Violence,3,Male,Rural,1130329,1
+Tamil Nadu,2020,Cyber Crime,3,Senior Citizen,Rural,1391167,1
+Delhi,2025,Burglary,3,Female,Urban,387813,1
+Odisha,2025,Domestic Violence,5,Senior Citizen,Rural,1517061,1
+Tamil Nadu,2025,Domestic Violence,2,Female,Semi-Urban,320226,0
+Delhi,2022,Fraud,4,Senior Citizen,Rural,294327,1
+Kerala,2020,Fraud,2,Senior Citizen,Rural,1688021,0
+Uttar Pradesh,2022,Kidnapping,1,Male,Rural,1144918,0
+Tamil Nadu,2024,Robbery,3,Senior Citizen,Rural,1713746,1
+Haryana,2024,Domestic Violence,4,Female,Semi-Urban,1517541,1
+Uttar Pradesh,2020,Burglary,4,Senior Citizen,Rural,322926,1
+Uttar Pradesh,2024,Drug Offense,4,Male,Rural,1667452,1
+Haryana,2025,Fraud,3,Female,Rural,1750242,1
+Haryana,2024,Drug Offense,4,Male,Rural,1206818,1
+Haryana,2021,Domestic Violence,3,Child,Semi-Urban,1568969,1
+Gujarat,2020,Burglary,3,Female,Semi-Urban,594392,0
+Kerala,2020,Murder,1,Child,Rural,1561251,0
+Delhi,2022,Kidnapping,2,Child,Urban,1871711,0
+Rajasthan,2022,Robbery,5,Male,Rural,1529707,0
+Tamil Nadu,2022,Fraud,5,Senior Citizen,Rural,773566,1
+Uttar Pradesh,2023,Kidnapping,4,Child,Urban,216765,1
+Delhi,2025,Robbery,2,Female,Semi-Urban,1213608,1
+Haryana,2025,Theft,2,Child,Urban,357201,1
+Kerala,2023,Fraud,4,Senior Citizen,Rural,1245404,1
+Uttar Pradesh,2022,Drug Offense,3,Female,Urban,418671,0
+Odisha,2020,Fraud,4,Female,Semi-Urban,1748925,1
+Uttar Pradesh,2024,Drug Offense,2,Female,Semi-Urban,925368,0
+Delhi,2021,Kidnapping,2,Child,Urban,705781,1
+Tamil Nadu,2025,Fraud,1,Child,Urban,1407531,0
+Uttar Pradesh,2023,Robbery,2,Female,Semi-Urban,897315,0
+Odisha,2021,Assault,4,Female,Rural,1365761,1
+Odisha,2020,Murder,5,Male,Semi-Urban,1865521,1
+Gujarat,2022,Murder,3,Male,Urban,191740,1
+Kerala,2025,Theft,4,Male,Rural,698008,1
+Delhi,2025,Cyber Crime,3,Male,Semi-Urban,850103,0
+Uttar Pradesh,2025,Drug Offense,5,Female,Semi-Urban,928537,0
+Haryana,2023,Domestic Violence,4,Child,Urban,1210506,1
+Haryana,2020,Drug Offense,3,Child,Urban,1758958,1
+Kerala,2025,Kidnapping,5,Child,Urban,1307799,1
+Haryana,2022,Robbery,5,Senior Citizen,Urban,1037876,1
+Rajasthan,2024,Robbery,3,Male,Rural,1921178,1
+Kerala,2021,Domestic Violence,2,Senior Citizen,Rural,1931615,1
+Gujarat,2022,Kidnapping,5,Male,Semi-Urban,785148,1
+Delhi,2020,Cyber Crime,2,Female,Semi-Urban,1217296,1
+Odisha,2024,Fraud,5,Female,Rural,369347,1
+Delhi,2022,Fraud,5,Senior Citizen,Rural,834703,1
+Gujarat,2021,Fraud,5,Female,Rural,1794373,1
+Karnataka,2022,Assault,4,Male,Rural,685280,1
+Rajasthan,2021,Burglary,5,Senior Citizen,Urban,1823972,1
+Maharashtra,2020,Assault,3,Child,Rural,639593,1
+Tamil Nadu,2022,Robbery,3,Child,Rural,948902,0
+Tamil Nadu,2024,Domestic Violence,1,Child,Rural,339788,1
+Kerala,2021,Fraud,5,Male,Rural,622796,1
+Maharashtra,2023,Murder,5,Female,Rural,1552935,0
+Kerala,2022,Assault,3,Child,Semi-Urban,1179898,0
+Haryana,2022,Drug Offense,3,Senior Citizen,Semi-Urban,1357727,1
+Maharashtra,2021,Burglary,1,Male,Urban,881057,1
+Rajasthan,2021,Drug Offense,2,Senior Citizen,Rural,877322,0
+Gujarat,2025,Assault,2,Child,Semi-Urban,893578,0
+Maharashtra,2023,Domestic Violence,1,Female,Rural,1394064,1
+Karnataka,2021,Burglary,3,Female,Rural,1006886,1
+Haryana,2021,Fraud,1,Female,Urban,386929,1
+Karnataka,2025,Assault,1,Male,Urban,1569616,1
+Odisha,2025,Kidnapping,3,Child,Rural,1794354,1
+Delhi,2022,Kidnapping,2,Senior Citizen,Semi-Urban,1765815,1
+Haryana,2024,Drug Offense,2,Female,Urban,1862572,0
+Rajasthan,2020,Burglary,4,Female,Semi-Urban,1317216,0
+Kerala,2023,Theft,1,Female,Rural,477320,1
+Uttar Pradesh,2021,Assault,2,Child,Semi-Urban,1557968,1
+Delhi,2020,Cyber Crime,2,Male,Urban,606981,1
+Odisha,2025,Kidnapping,2,Female,Semi-Urban,1600325,1
+Uttar Pradesh,2020,Assault,5,Senior Citizen,Semi-Urban,976074,0
+Maharashtra,2023,Burglary,4,Male,Semi-Urban,729697,1
+Maharashtra,2020,Theft,4,Senior Citizen,Rural,1030447,1
+Karnataka,2023,Assault,3,Female,Urban,1782878,0
+Gujarat,2020,Assault,5,Senior Citizen,Semi-Urban,1602105,0
+Rajasthan,2024,Robbery,4,Male,Rural,1429252,1
+Maharashtra,2023,Drug Offense,4,Male,Semi-Urban,1708552,0
+Odisha,2021,Cyber Crime,3,Female,Rural,285503,1
+Delhi,2021,Burglary,4,Senior Citizen,Semi-Urban,246261,1
+Tamil Nadu,2020,Domestic Violence,4,Male,Semi-Urban,740315,0
+Kerala,2023,Fraud,4,Female,Rural,344949,0
+Maharashtra,2023,Theft,1,Child,Urban,1261951,1
+Gujarat,2023,Assault,1,Senior Citizen,Urban,1366497,1
+Kerala,2025,Burglary,4,Senior Citizen,Semi-Urban,618483,1
+Maharashtra,2021,Cyber Crime,4,Male,Semi-Urban,995345,0
+Karnataka,2024,Burglary,5,Female,Semi-Urban,1536349,0
+Delhi,2023,Domestic Violence,4,Child,Semi-Urban,1179733,1
+Karnataka,2022,Fraud,1,Female,Semi-Urban,472873,1
+Uttar Pradesh,2025,Kidnapping,2,Female,Semi-Urban,816443,0
+Delhi,2024,Fraud,5,Female,Semi-Urban,670484,1
+Odisha,2021,Theft,2,Female,Urban,745006,1
+Kerala,2024,Theft,3,Male,Urban,862493,0
+Odisha,2025,Theft,3,Senior Citizen,Urban,300176,1
+Tamil Nadu,2020,Burglary,2,Female,Urban,1512530,0
+Tamil Nadu,2025,Drug Offense,3,Senior Citizen,Rural,1458348,1
+Maharashtra,2025,Burglary,3,Male,Semi-Urban,957176,1
+Gujarat,2023,Domestic Violence,2,Senior Citizen,Rural,455179,1
+Tamil Nadu,2021,Burglary,5,Male,Rural,312700,1
+Uttar Pradesh,2025,Robbery,5,Senior Citizen,Urban,414125,0
+Rajasthan,2024,Domestic Violence,4,Male,Rural,491403,1
+Karnataka,2021,Theft,2,Child,Rural,1982381,1
+Karnataka,2022,Murder,4,Female,Urban,1897988,0
+Gujarat,2022,Robbery,1,Senior Citizen,Urban,959501,0
+Maharashtra,2022,Drug Offense,5,Senior Citizen,Rural,1619053,1
+Uttar Pradesh,2024,Kidnapping,2,Female,Urban,1432835,1
+Maharashtra,2020,Robbery,1,Child,Urban,1954406,0
+Tamil Nadu,2021,Domestic Violence,5,Male,Semi-Urban,1736231,1
+Uttar Pradesh,2025,Cyber Crime,4,Child,Semi-Urban,1135181,1
+Tamil Nadu,2022,Fraud,1,Male,Urban,801292,1
+Haryana,2022,Kidnapping,5,Male,Urban,512050,1
+Uttar Pradesh,2023,Burglary,4,Child,Rural,121351,1
+Tamil Nadu,2024,Kidnapping,5,Senior Citizen,Urban,1639493,1
+Delhi,2024,Drug Offense,4,Female,Urban,1970710,1
+Gujarat,2020,Robbery,4,Child,Urban,1964069,1
+Maharashtra,2025,Theft,1,Female,Urban,441535,0
+Haryana,2023,Theft,1,Child,Rural,1376082,0
+Haryana,2024,Assault,5,Senior Citizen,Urban,127798,0
+Rajasthan,2024,Burglary,5,Senior Citizen,Semi-Urban,1568094,1
+Tamil Nadu,2025,Theft,5,Male,Urban,716257,0
+Tamil Nadu,2024,Theft,2,Child,Semi-Urban,630533,1
+Rajasthan,2021,Theft,3,Child,Rural,668460,0
+Uttar Pradesh,2020,Fraud,1,Senior Citizen,Urban,820986,1
+Delhi,2022,Theft,3,Female,Rural,1188598,1
+Maharashtra,2020,Burglary,1,Male,Rural,1341422,1
+Maharashtra,2025,Theft,2,Senior Citizen,Semi-Urban,892811,0
+Odisha,2024,Theft,1,Female,Rural,1807816,1
+Delhi,2022,Drug Offense,2,Child,Semi-Urban,901836,0
+Odisha,2023,Burglary,4,Child,Urban,957937,0
+Karnataka,2024,Burglary,3,Senior Citizen,Semi-Urban,1384241,1
+Maharashtra,2023,Drug Offense,4,Child,Rural,594175,1
+Odisha,2025,Burglary,4,Female,Urban,454558,1
+Tamil Nadu,2021,Fraud,4,Female,Semi-Urban,594698,0
+Rajasthan,2022,Assault,1,Child,Urban,1402871,0
+Tamil Nadu,2023,Kidnapping,3,Child,Urban,1090210,0
+Uttar Pradesh,2024,Robbery,5,Senior Citizen,Urban,1348016,1
+Kerala,2025,Theft,1,Senior Citizen,Urban,923517,1
+Rajasthan,2020,Fraud,4,Female,Rural,1162342,1
+Odisha,2020,Assault,4,Male,Urban,155993,1
+Kerala,2025,Domestic Violence,4,Senior Citizen,Rural,683579,1
+Maharashtra,2020,Fraud,4,Senior Citizen,Urban,579586,0
+Uttar Pradesh,2024,Kidnapping,2,Male,Urban,1078466,1
+Rajasthan,2025,Theft,1,Child,Rural,1632844,0
+Rajasthan,2020,Fraud,4,Senior Citizen,Urban,1406856,1
+Kerala,2022,Burglary,3,Senior Citizen,Rural,944977,1
+Maharashtra,2025,Kidnapping,5,Male,Urban,1486764,0
+Maharashtra,2022,Theft,4,Male,Rural,1561790,0
+Haryana,2025,Theft,1,Child,Semi-Urban,892368,1
+Delhi,2021,Burglary,1,Senior Citizen,Urban,1897560,0
+Haryana,2021,Assault,5,Male,Urban,537364,0
+Odisha,2023,Cyber Crime,2,Senior Citizen,Semi-Urban,1453160,1
+Maharashtra,2020,Fraud,4,Child,Semi-Urban,610298,0
+Uttar Pradesh,2020,Burglary,4,Male,Semi-Urban,913382,0
+Kerala,2022,Murder,5,Child,Rural,724437,0
+Gujarat,2023,Cyber Crime,3,Senior Citizen,Urban,1508199,1
+Kerala,2022,Assault,4,Female,Semi-Urban,525887,0
+Maharashtra,2022,Murder,2,Male,Urban,1935738,1
+Tamil Nadu,2024,Drug Offense,3,Senior Citizen,Semi-Urban,1493043,1
+Haryana,2024,Murder,1,Male,Rural,1694218,0
+Maharashtra,2025,Fraud,3,Senior Citizen,Semi-Urban,1966355,1
+Tamil Nadu,2025,Robbery,5,Female,Rural,371332,1
+Rajasthan,2024,Burglary,3,Senior Citizen,Urban,995513,1
+Uttar Pradesh,2023,Robbery,1,Senior Citizen,Urban,224428,0
+Rajasthan,2024,Burglary,4,Male,Semi-Urban,1250888,0
+Odisha,2021,Theft,5,Senior Citizen,Semi-Urban,836600,1
+Uttar Pradesh,2021,Robbery,3,Senior Citizen,Rural,1916402,0
+Odisha,2020,Fraud,2,Senior Citizen,Rural,757851,1
+Odisha,2020,Robbery,4,Senior Citizen,Rural,1400929,1
+Karnataka,2025,Kidnapping,4,Senior Citizen,Semi-Urban,862866,0
+Rajasthan,2022,Theft,1,Male,Semi-Urban,122216,0
+Odisha,2025,Drug Offense,5,Senior Citizen,Semi-Urban,1215913,1
+Haryana,2022,Burglary,2,Senior Citizen,Semi-Urban,1699435,0
+Rajasthan,2021,Cyber Crime,1,Child,Semi-Urban,220928,0
+Maharashtra,2022,Assault,3,Senior Citizen,Semi-Urban,145065,0
+Karnataka,2021,Murder,4,Female,Semi-Urban,1024486,0
+Rajasthan,2024,Murder,3,Female,Urban,1173742,1
+Gujarat,2025,Kidnapping,5,Female,Urban,416189,0
+Uttar Pradesh,2022,Theft,5,Senior Citizen,Semi-Urban,1038118,1
+Gujarat,2024,Cyber Crime,4,Male,Urban,1573792,1
+Haryana,2022,Fraud,5,Female,Rural,555625,1
+Tamil Nadu,2025,Domestic Violence,1,Senior Citizen,Rural,534121,1
+Rajasthan,2020,Drug Offense,1,Female,Rural,1822365,1
+Odisha,2024,Theft,3,Senior Citizen,Rural,1341544,1
+Tamil Nadu,2020,Domestic Violence,1,Senior Citizen,Semi-Urban,1359184,1
+Rajasthan,2022,Murder,5,Female,Urban,896801,1
+Odisha,2025,Burglary,2,Male,Semi-Urban,1343189,0
+Tamil Nadu,2021,Domestic Violence,3,Female,Semi-Urban,911398,1
+Rajasthan,2024,Kidnapping,2,Female,Semi-Urban,709178,0
+Uttar Pradesh,2023,Murder,1,Female,Urban,761387,0
+Odisha,2024,Robbery,1,Senior Citizen,Urban,177231,1
+Gujarat,2023,Murder,2,Senior Citizen,Semi-Urban,1820903,1
+Maharashtra,2022,Theft,4,Female,Rural,137400,0
+Gujarat,2022,Domestic Violence,2,Male,Semi-Urban,185630,1
+Haryana,2023,Drug Offense,2,Child,Rural,1024613,1
+Haryana,2021,Theft,1,Male,Urban,813945,1
+Delhi,2023,Cyber Crime,1,Male,Rural,1310640,1
+Maharashtra,2023,Robbery,5,Female,Semi-Urban,107645,1
+Delhi,2024,Domestic Violence,4,Male,Semi-Urban,440390,1
+Karnataka,2022,Burglary,5,Female,Urban,552528,0
+Maharashtra,2024,Drug Offense,1,Female,Semi-Urban,480309,0
+Kerala,2021,Kidnapping,2,Male,Semi-Urban,1984648,1
+Uttar Pradesh,2023,Murder,4,Male,Urban,1132953,0
+Gujarat,2021,Murder,4,Senior Citizen,Urban,1472795,0
+Odisha,2021,Kidnapping,2,Male,Urban,1114745,1
+Uttar Pradesh,2020,Assault,1,Senior Citizen,Semi-Urban,1902741,1
+Gujarat,2021,Theft,1,Male,Urban,799188,1
+Maharashtra,2021,Theft,5,Male,Rural,1325241,1
+Odisha,2025,Drug Offense,1,Child,Rural,1496934,0
+Karnataka,2023,Burglary,1,Child,Urban,1450403,1
+Delhi,2022,Drug Offense,1,Female,Semi-Urban,1544273,1
+Delhi,2022,Fraud,4,Senior Citizen,Urban,1970027,0
+Uttar Pradesh,2025,Fraud,1,Senior Citizen,Urban,1502139,1
+Gujarat,2025,Murder,3,Male,Rural,1661189,0
+Gujarat,2022,Domestic Violence,3,Child,Semi-Urban,1705885,1
+Odisha,2021,Murder,5,Child,Urban,218379,1
+Delhi,2021,Cyber Crime,2,Female,Rural,274489,1
+Karnataka,2024,Kidnapping,5,Female,Urban,685609,1
+Haryana,2021,Domestic Violence,5,Male,Rural,981304,1
+Delhi,2025,Assault,5,Male,Semi-Urban,291498,0
+Haryana,2023,Fraud,3,Male,Semi-Urban,1443478,0
+Uttar Pradesh,2025,Domestic Violence,2,Female,Urban,1593532,1
+Karnataka,2020,Domestic Violence,5,Female,Urban,313722,0
+Maharashtra,2023,Robbery,3,Female,Rural,1648726,0
+Haryana,2023,Drug Offense,5,Child,Urban,1366941,0
+Gujarat,2022,Drug Offense,5,Senior Citizen,Semi-Urban,241173,1
+Delhi,2022,Robbery,5,Child,Urban,1476484,0
+Delhi,2023,Cyber Crime,1,Child,Urban,219288,1
+Tamil Nadu,2023,Assault,4,Female,Semi-Urban,1772429,1
+Kerala,2022,Fraud,1,Male,Rural,630522,1
+Maharashtra,2021,Burglary,4,Male,Urban,435615,1
+Rajasthan,2022,Murder,2,Child,Semi-Urban,1098516,1
+Rajasthan,2021,Fraud,1,Child,Rural,291574,1
+Tamil Nadu,2025,Theft,1,Female,Semi-Urban,486385,0
+Delhi,2024,Fraud,4,Senior Citizen,Urban,1242822,1
+Uttar Pradesh,2022,Kidnapping,1,Senior Citizen,Semi-Urban,1829288,1
+Maharashtra,2024,Drug Offense,5,Senior Citizen,Semi-Urban,985828,1
+Rajasthan,2021,Domestic Violence,5,Female,Urban,446150,1
+Rajasthan,2024,Robbery,2,Female,Rural,1860342,1
+Maharashtra,2021,Theft,3,Child,Rural,1417736,1
+Odisha,2022,Robbery,4,Male,Semi-Urban,104543,1
+Karnataka,2023,Robbery,4,Child,Rural,1528125,1
+Odisha,2020,Murder,5,Female,Semi-Urban,1688368,1
+Delhi,2022,Fraud,3,Child,Rural,185651,1
+Haryana,2021,Murder,1,Male,Urban,1186471,1
+Haryana,2023,Domestic Violence,4,Male,Urban,259736,0
+Karnataka,2022,Drug Offense,4,Female,Urban,1998974,1
+Karnataka,2021,Kidnapping,5,Child,Semi-Urban,1558352,1
+Uttar Pradesh,2023,Murder,4,Child,Rural,1178910,1
+Odisha,2021,Kidnapping,1,Child,Semi-Urban,373718,0
+Rajasthan,2025,Fraud,4,Child,Semi-Urban,394022,0
+Gujarat,2024,Assault,2,Child,Semi-Urban,386251,0
+Gujarat,2022,Domestic Violence,5,Male,Rural,1855230,1
+Uttar Pradesh,2023,Murder,4,Female,Urban,1138645,1
+Haryana,2022,Theft,3,Male,Urban,1913209,1
+Kerala,2022,Fraud,5,Child,Semi-Urban,1081962,1
+Haryana,2022,Murder,5,Female,Semi-Urban,1736048,1
+Tamil Nadu,2024,Domestic Violence,3,Male,Rural,1302846,1
+Odisha,2023,Robbery,2,Child,Rural,840850,1
+Delhi,2023,Drug Offense,5,Female,Rural,263853,1
+Maharashtra,2021,Fraud,2,Senior Citizen,Urban,1008292,1
+Kerala,2021,Burglary,3,Male,Rural,550421,0
+Gujarat,2025,Theft,1,Senior Citizen,Rural,1901857,1
+Rajasthan,2023,Robbery,2,Female,Rural,1591506,1
+Rajasthan,2025,Kidnapping,3,Male,Semi-Urban,342853,0
+Gujarat,2020,Cyber Crime,5,Child,Urban,519466,0
+Haryana,2020,Theft,3,Female,Rural,1503944,0
+Odisha,2025,Fraud,1,Male,Rural,775468,0
+Rajasthan,2024,Fraud,5,Child,Semi-Urban,504391,1
+Gujarat,2021,Cyber Crime,1,Female,Urban,1010243,1
+Maharashtra,2021,Cyber Crime,1,Female,Urban,1923270,1
+Karnataka,2025,Kidnapping,3,Male,Rural,308932,0
+Tamil Nadu,2021,Theft,2,Child,Urban,1061261,0
+Maharashtra,2023,Drug Offense,3,Child,Semi-Urban,105967,1
+Maharashtra,2024,Domestic Violence,2,Male,Urban,1544153,0
+Gujarat,2025,Cyber Crime,4,Female,Rural,848360,1
+Kerala,2024,Assault,1,Female,Urban,613322,0
+Haryana,2025,Theft,2,Child,Urban,1516286,1
+Uttar Pradesh,2022,Burglary,1,Child,Semi-Urban,1334830,1
+Rajasthan,2023,Assault,2,Female,Semi-Urban,1962266,1
+Kerala,2022,Kidnapping,2,Child,Urban,1854265,0
+Tamil Nadu,2024,Kidnapping,5,Child,Semi-Urban,686847,1
+Odisha,2025,Assault,5,Child,Rural,1200727,1
+Karnataka,2020,Fraud,4,Female,Rural,859238,1
+Gujarat,2024,Cyber Crime,4,Female,Rural,1413404,1
+Uttar Pradesh,2022,Burglary,3,Senior Citizen,Rural,648799,1
+Gujarat,2024,Domestic Violence,1,Child,Semi-Urban,680436,1
+Tamil Nadu,2024,Assault,1,Male,Urban,1152055,0
+Maharashtra,2025,Robbery,5,Female,Urban,645185,1
+Rajasthan,2021,Burglary,3,Child,Rural,218333,1
+Tamil Nadu,2025,Murder,2,Senior Citizen,Semi-Urban,701856,1
+Kerala,2021,Cyber Crime,2,Child,Rural,341674,1
+Rajasthan,2021,Kidnapping,4,Female,Rural,1956566,1
+Haryana,2022,Cyber Crime,2,Male,Rural,855990,1
+Gujarat,2021,Cyber Crime,5,Male,Rural,1963095,0
+Odisha,2021,Kidnapping,5,Senior Citizen,Semi-Urban,1055330,1
+Kerala,2024,Domestic Violence,5,Female,Urban,1243822,1
+Gujarat,2022,Robbery,5,Child,Rural,869248,0
+Haryana,2023,Assault,4,Child,Urban,1183864,0
+Haryana,2024,Fraud,5,Child,Semi-Urban,416882,0
+Tamil Nadu,2024,Assault,1,Senior Citizen,Semi-Urban,1216917,1
+Uttar Pradesh,2023,Theft,3,Male,Rural,1205846,1
+Uttar Pradesh,2021,Burglary,5,Senior Citizen,Urban,1223192,0
+Delhi,2020,Cyber Crime,3,Female,Urban,1225863,0
+Maharashtra,2024,Domestic Violence,5,Female,Rural,1908633,1
+Uttar Pradesh,2021,Burglary,4,Female,Semi-Urban,1056538,1
+Maharashtra,2020,Assault,3,Male,Semi-Urban,361541,0
+Tamil Nadu,2022,Robbery,4,Female,Rural,1946412,1
+Kerala,2023,Kidnapping,1,Female,Semi-Urban,1986829,1
+Gujarat,2023,Murder,5,Senior Citizen,Urban,1768427,1
+Uttar Pradesh,2025,Robbery,4,Senior Citizen,Semi-Urban,1561637,1
+Haryana,2020,Cyber Crime,5,Male,Rural,454324,1
+Rajasthan,2021,Kidnapping,5,Male,Urban,1204444,1
+Tamil Nadu,2021,Assault,4,Child,Urban,575096,0
+Delhi,2024,Assault,2,Senior Citizen,Urban,650331,1
+Uttar Pradesh,2025,Assault,3,Female,Semi-Urban,1331588,1
+Odisha,2022,Fraud,4,Senior Citizen,Urban,526643,0
+Karnataka,2023,Murder,4,Child,Semi-Urban,356467,1
+Uttar Pradesh,2020,Robbery,2,Male,Semi-Urban,1706811,1
+Delhi,2022,Drug Offense,5,Female,Semi-Urban,501824,1
+Delhi,2025,Kidnapping,1,Child,Urban,848215,0
+Odisha,2021,Drug Offense,5,Female,Semi-Urban,323066,1
+Odisha,2022,Assault,4,Child,Urban,285858,1
+Maharashtra,2025,Burglary,2,Female,Rural,471311,1
+Haryana,2023,Domestic Violence,4,Senior Citizen,Rural,857618,0
+Haryana,2020,Robbery,2,Senior Citizen,Urban,1120979,0
+Gujarat,2022,Murder,5,Female,Urban,142778,1
+Rajasthan,2021,Fraud,4,Female,Rural,694790,1
+Maharashtra,2022,Kidnapping,1,Male,Semi-Urban,1902789,1
+Haryana,2020,Theft,4,Male,Rural,445720,1
+Kerala,2020,Burglary,3,Female,Urban,1844385,1
+Maharashtra,2022,Murder,3,Senior Citizen,Rural,854022,0
+Kerala,2023,Domestic Violence,1,Female,Rural,757202,1
+Delhi,2022,Drug Offense,5,Male,Semi-Urban,1263227,1
+Tamil Nadu,2023,Cyber Crime,1,Child,Urban,1310531,1
+Uttar Pradesh,2025,Murder,4,Male,Semi-Urban,1548202,1
+Karnataka,2023,Fraud,4,Female,Urban,983768,1
+Delhi,2022,Domestic Violence,1,Female,Semi-Urban,1998661,1
+Gujarat,2021,Robbery,2,Male,Semi-Urban,1227491,1
+Maharashtra,2022,Fraud,4,Male,Rural,1635016,0
+Gujarat,2020,Kidnapping,4,Child,Urban,721163,1
+Maharashtra,2022,Fraud,1,Senior Citizen,Rural,1385162,0
+Rajasthan,2022,Theft,2,Female,Urban,1535399,1
+Karnataka,2020,Robbery,4,Male,Urban,1699152,1
+Odisha,2023,Kidnapping,5,Female,Semi-Urban,1834790,1
+Uttar Pradesh,2024,Fraud,1,Male,Urban,621361,1
+Uttar Pradesh,2024,Murder,3,Female,Rural,1380152,0
+Gujarat,2020,Theft,3,Male,Rural,1752996,0
+Tamil Nadu,2020,Kidnapping,4,Senior Citizen,Rural,1594523,1
+Haryana,2024,Theft,4,Child,Urban,1985408,0
+Kerala,2025,Murder,5,Child,Semi-Urban,382460,1
+Maharashtra,2020,Cyber Crime,1,Male,Urban,215862,0
+Kerala,2025,Kidnapping,1,Senior Citizen,Rural,1484594,1
+Tamil Nadu,2024,Murder,3,Male,Urban,1187578,0
+Odisha,2021,Fraud,4,Male,Urban,342331,1
+Kerala,2024,Theft,2,Senior Citizen,Urban,1960210,0
+Odisha,2021,Assault,4,Senior Citizen,Semi-Urban,1693710,0
+Delhi,2024,Domestic Violence,2,Child,Semi-Urban,1564087,0
+Haryana,2024,Burglary,5,Female,Rural,1749255,1
+Odisha,2020,Murder,5,Male,Urban,583662,1
+Rajasthan,2022,Kidnapping,2,Female,Rural,1408522,1
+Haryana,2021,Cyber Crime,3,Female,Urban,546212,1
+Maharashtra,2020,Drug Offense,2,Male,Semi-Urban,571700,0
+Kerala,2020,Assault,1,Female,Semi-Urban,1443363,1
+Kerala,2024,Cyber Crime,5,Child,Urban,1370121,1
+Odisha,2021,Drug Offense,4,Senior Citizen,Urban,695943,1
+Kerala,2025,Assault,3,Senior Citizen,Urban,724883,1
+Maharashtra,2020,Domestic Violence,1,Child,Semi-Urban,996223,1
+Rajasthan,2021,Cyber Crime,3,Senior Citizen,Semi-Urban,413125,0
+Odisha,2020,Burglary,1,Male,Rural,584233,1
+Delhi,2023,Domestic Violence,3,Male,Urban,1915827,1
+Kerala,2025,Burglary,5,Female,Urban,1041801,1
+Odisha,2024,Robbery,5,Male,Urban,759055,1
+Kerala,2022,Robbery,3,Child,Rural,945851,1
+Odisha,2020,Burglary,5,Senior Citizen,Semi-Urban,1203171,0
+Gujarat,2025,Cyber Crime,3,Child,Rural,1753350,1
+Karnataka,2025,Kidnapping,5,Child,Urban,848459,1
+Delhi,2022,Drug Offense,2,Senior Citizen,Semi-Urban,296693,1
+Tamil Nadu,2023,Domestic Violence,5,Child,Rural,1891847,1
+Kerala,2025,Murder,1,Child,Rural,146892,1
+Haryana,2025,Theft,5,Child,Urban,1798620,1
+Uttar Pradesh,2021,Theft,1,Male,Semi-Urban,232470,1
+Karnataka,2020,Murder,2,Senior Citizen,Semi-Urban,893222,1
+Kerala,2025,Kidnapping,3,Male,Semi-Urban,1992550,1
+Delhi,2020,Fraud,5,Senior Citizen,Rural,959655,0
+Delhi,2020,Cyber Crime,5,Female,Semi-Urban,130930,1
+Maharashtra,2021,Robbery,3,Female,Semi-Urban,461974,1
+Karnataka,2020,Assault,2,Female,Semi-Urban,1948966,0
+Kerala,2024,Theft,4,Female,Urban,372723,0
+Kerala,2020,Fraud,1,Child,Urban,684954,1
+Maharashtra,2021,Assault,1,Senior Citizen,Semi-Urban,1455232,0
+Kerala,2024,Assault,3,Child,Semi-Urban,715591,0
+Gujarat,2022,Domestic Violence,4,Female,Semi-Urban,880889,1
+Haryana,2025,Murder,2,Male,Rural,1447756,1
+Odisha,2024,Kidnapping,3,Senior Citizen,Urban,677275,1
+Tamil Nadu,2021,Theft,2,Female,Rural,1831154,1
+Odisha,2023,Burglary,5,Male,Rural,379315,1
+Tamil Nadu,2020,Burglary,5,Male,Semi-Urban,1069909,1
+Gujarat,2025,Murder,3,Senior Citizen,Urban,334647,0
+Tamil Nadu,2024,Murder,2,Male,Urban,1631316,0
+Maharashtra,2023,Cyber Crime,2,Senior Citizen,Rural,1051379,1
+Maharashtra,2023,Assault,3,Female,Urban,1967155,1
+Odisha,2021,Domestic Violence,4,Male,Semi-Urban,133831,1
+Rajasthan,2022,Fraud,2,Senior Citizen,Urban,1685372,1
+Odisha,2021,Fraud,5,Male,Rural,1904594,1
+Karnataka,2022,Theft,2,Female,Semi-Urban,1757048,1
+Karnataka,2025,Theft,5,Senior Citizen,Semi-Urban,1271788,0
+Maharashtra,2025,Burglary,3,Senior Citizen,Urban,647659,0
+Karnataka,2021,Theft,2,Child,Semi-Urban,1401017,0
+Karnataka,2025,Drug Offense,2,Male,Rural,299060,1
+Haryana,2022,Fraud,4,Senior Citizen,Semi-Urban,394232,1
+Gujarat,2020,Cyber Crime,5,Child,Rural,1671453,1
+Gujarat,2022,Domestic Violence,1,Male,Rural,139546,1
+Haryana,2022,Robbery,3,Male,Rural,1097184,1
+Odisha,2023,Murder,2,Senior Citizen,Semi-Urban,461004,0
+Rajasthan,2020,Cyber Crime,3,Child,Rural,1845411,0
+Tamil Nadu,2021,Fraud,4,Child,Urban,1455924,0
+Tamil Nadu,2022,Burglary,5,Female,Rural,515445,1
+Tamil Nadu,2022,Robbery,3,Female,Semi-Urban,142034,0
+Karnataka,2025,Theft,2,Senior Citizen,Rural,1013572,1
+Haryana,2020,Burglary,5,Senior Citizen,Urban,195920,1
+Odisha,2020,Theft,4,Male,Rural,775959,1
+Kerala,2021,Fraud,5,Senior Citizen,Urban,1909134,1
+Karnataka,2021,Kidnapping,1,Child,Urban,1125477,1
+Odisha,2021,Burglary,2,Senior Citizen,Rural,540638,1
+Rajasthan,2023,Assault,5,Child,Semi-Urban,194426,0
+Uttar Pradesh,2022,Murder,3,Female,Urban,1504001,1
+Tamil Nadu,2025,Drug Offense,5,Child,Urban,402426,1
+Maharashtra,2025,Fraud,3,Senior Citizen,Semi-Urban,935082,1
+Rajasthan,2021,Domestic Violence,4,Child,Semi-Urban,676172,1
+Haryana,2024,Drug Offense,2,Female,Urban,1455767,0
+Tamil Nadu,2025,Burglary,1,Male,Urban,1105446,0
+Kerala,2020,Fraud,4,Male,Rural,1027907,1
+Haryana,2024,Domestic Violence,1,Child,Urban,718018,1
+Haryana,2020,Burglary,3,Female,Rural,671761,0
+Tamil Nadu,2021,Cyber Crime,4,Female,Rural,1228091,1
+Rajasthan,2025,Fraud,5,Male,Urban,1062466,0
+Karnataka,2022,Burglary,3,Female,Urban,853441,0
+Gujarat,2021,Theft,4,Male,Urban,1768341,1
+Kerala,2023,Robbery,2,Senior Citizen,Urban,209546,0
+Rajasthan,2021,Fraud,2,Senior Citizen,Rural,1921187,1
+Maharashtra,2022,Robbery,3,Female,Rural,1545750,1
+Karnataka,2021,Cyber Crime,1,Senior Citizen,Urban,785033,1
+Rajasthan,2025,Burglary,3,Female,Rural,1839086,1
+Uttar Pradesh,2023,Theft,2,Female,Semi-Urban,376951,1
+Maharashtra,2020,Murder,1,Child,Semi-Urban,1913984,1
+Tamil Nadu,2025,Murder,2,Senior Citizen,Semi-Urban,961404,1
+Gujarat,2022,Murder,4,Senior Citizen,Urban,991232,0
+Haryana,2023,Murder,4,Senior Citizen,Rural,1087636,0
+Odisha,2020,Assault,3,Female,Semi-Urban,1327943,1
+Uttar Pradesh,2021,Burglary,4,Senior Citizen,Urban,552687,0
+Rajasthan,2023,Murder,4,Child,Semi-Urban,264224,1
+Odisha,2022,Drug Offense,3,Female,Urban,1785169,0
+Gujarat,2025,Robbery,4,Female,Rural,112693,0
+Karnataka,2023,Drug Offense,1,Male,Urban,1840097,0
+Gujarat,2025,Domestic Violence,5,Child,Urban,810685,0
+Delhi,2025,Domestic Violence,2,Child,Urban,1500752,1
+Gujarat,2023,Theft,5,Child,Semi-Urban,1995767,0
+Gujarat,2024,Robbery,3,Senior Citizen,Semi-Urban,1283476,0
+Uttar Pradesh,2023,Robbery,2,Female,Semi-Urban,1880207,1
+Tamil Nadu,2023,Theft,2,Senior Citizen,Rural,1679309,1
+Uttar Pradesh,2025,Assault,4,Male,Urban,1517979,0
+Karnataka,2021,Kidnapping,4,Senior Citizen,Rural,1481242,0
+Rajasthan,2020,Fraud,4,Male,Rural,1641242,1
+Tamil Nadu,2023,Burglary,5,Child,Semi-Urban,416071,0
+Gujarat,2022,Domestic Violence,2,Senior Citizen,Semi-Urban,983016,1
+Gujarat,2024,Robbery,4,Senior Citizen,Semi-Urban,860184,1
+Tamil Nadu,2020,Murder,1,Senior Citizen,Urban,542417,1
+Odisha,2025,Theft,4,Senior Citizen,Urban,1921251,1
+Rajasthan,2025,Theft,1,Senior Citizen,Urban,1125791,0
+Delhi,2025,Burglary,3,Female,Semi-Urban,1385384,1
+Delhi,2023,Cyber Crime,4,Female,Semi-Urban,1616110,1
+Tamil Nadu,2023,Cyber Crime,4,Child,Rural,566006,1
+Rajasthan,2022,Drug Offense,5,Senior Citizen,Semi-Urban,286052,1
+Maharashtra,2020,Domestic Violence,1,Male,Rural,1438711,1
+Tamil Nadu,2020,Assault,1,Female,Urban,1118125,1
+Gujarat,2025,Kidnapping,3,Female,Urban,1510096,0
+Delhi,2025,Drug Offense,4,Senior Citizen,Semi-Urban,1573754,1
+Kerala,2024,Domestic Violence,5,Male,Urban,1668116,1
+Gujarat,2025,Domestic Violence,2,Child,Rural,1478655,1
+Gujarat,2025,Assault,2,Female,Rural,1801016,0
+Tamil Nadu,2025,Domestic Violence,5,Child,Urban,197356,1
+Gujarat,2022,Murder,2,Female,Rural,252682,1
+Delhi,2020,Theft,5,Female,Urban,1801299,1
+Kerala,2021,Drug Offense,4,Male,Urban,153632,1
+Maharashtra,2021,Burglary,2,Senior Citizen,Semi-Urban,493347,1
+Kerala,2022,Drug Offense,1,Female,Urban,1386685,0
+Maharashtra,2022,Assault,1,Senior Citizen,Rural,1408114,1
+Delhi,2025,Murder,2,Female,Urban,948207,1
+Maharashtra,2023,Drug Offense,1,Female,Urban,528098,1
+Odisha,2022,Murder,2,Child,Urban,1501358,1
+Odisha,2022,Theft,2,Female,Semi-Urban,297179,1
+Rajasthan,2022,Drug Offense,1,Senior Citizen,Urban,1455739,1
+Maharashtra,2023,Kidnapping,3,Female,Semi-Urban,288128,0
+Uttar Pradesh,2023,Cyber Crime,5,Female,Rural,1814008,0
+Rajasthan,2020,Robbery,5,Senior Citizen,Rural,371465,0
+Odisha,2022,Burglary,5,Senior Citizen,Rural,613654,0
+Delhi,2020,Murder,5,Senior Citizen,Urban,1596480,1
+Odisha,2021,Fraud,3,Female,Urban,994368,0
+Karnataka,2021,Kidnapping,4,Female,Semi-Urban,270267,0
+Rajasthan,2024,Domestic Violence,2,Female,Urban,207431,1
+Delhi,2022,Burglary,4,Child,Semi-Urban,1929427,1
+Odisha,2020,Drug Offense,1,Female,Urban,1814710,0
+Karnataka,2025,Cyber Crime,2,Male,Semi-Urban,738683,1
+Maharashtra,2020,Robbery,5,Male,Rural,1648993,1
+Rajasthan,2022,Kidnapping,4,Female,Rural,1085381,1
+Rajasthan,2024,Theft,2,Senior Citizen,Rural,671454,0
+Rajasthan,2020,Murder,5,Female,Rural,1355029,1
+Uttar Pradesh,2022,Theft,2,Male,Urban,244654,0
+Uttar Pradesh,2024,Drug Offense,1,Senior Citizen,Semi-Urban,852470,1
+Kerala,2023,Assault,5,Child,Urban,1794822,1
+Odisha,2023,Murder,1,Male,Rural,315844,1
+Haryana,2025,Theft,4,Male,Urban,159626,1
+Karnataka,2023,Murder,3,Female,Semi-Urban,618265,1
+Kerala,2021,Robbery,2,Child,Urban,1203144,0
+Odisha,2023,Drug Offense,2,Male,Rural,1040342,1
+Gujarat,2022,Cyber Crime,4,Child,Semi-Urban,499644,1
+Delhi,2025,Burglary,1,Senior Citizen,Rural,325759,1
+Delhi,2024,Burglary,2,Child,Semi-Urban,676081,0
+Haryana,2025,Fraud,2,Child,Semi-Urban,1133338,0
+Tamil Nadu,2025,Fraud,3,Female,Semi-Urban,1991933,1
+Uttar Pradesh,2020,Assault,4,Senior Citizen,Urban,1738487,1
+Maharashtra,2023,Domestic Violence,3,Female,Rural,945151,0
+Odisha,2023,Robbery,1,Senior Citizen,Urban,996006,1
+Kerala,2025,Domestic Violence,3,Senior Citizen,Rural,1515124,0
+Haryana,2024,Domestic Violence,2,Child,Semi-Urban,1788875,0
+Karnataka,2022,Domestic Violence,4,Female,Urban,577472,1
+Maharashtra,2024,Robbery,5,Male,Urban,171559,0
+Rajasthan,2021,Assault,1,Female,Semi-Urban,902404,1
+Kerala,2020,Murder,5,Child,Rural,1960049,0
+Rajasthan,2022,Kidnapping,3,Female,Urban,1892271,0
+Tamil Nadu,2022,Robbery,3,Female,Semi-Urban,1033426,0
+Tamil Nadu,2023,Drug Offense,3,Female,Semi-Urban,1354465,0
+Karnataka,2021,Theft,1,Senior Citizen,Semi-Urban,1907036,1
+Tamil Nadu,2020,Kidnapping,1,Male,Rural,1540975,0
+Uttar Pradesh,2023,Cyber Crime,4,Child,Urban,1441444,1
+Kerala,2022,Domestic Violence,1,Child,Rural,1404810,1
+Haryana,2024,Murder,2,Male,Rural,501960,1
+Odisha,2024,Burglary,2,Senior Citizen,Semi-Urban,1843430,1
+Gujarat,2022,Burglary,2,Child,Semi-Urban,224186,0
+Gujarat,2025,Cyber Crime,3,Female,Urban,1300198,1
+Delhi,2024,Fraud,1,Male,Urban,615253,1
+Delhi,2020,Drug Offense,3,Female,Semi-Urban,1288872,0
+Karnataka,2024,Burglary,5,Child,Semi-Urban,1795367,0
+Odisha,2022,Robbery,1,Child,Rural,707499,0
+Uttar Pradesh,2024,Fraud,5,Male,Rural,1983315,1
+Karnataka,2022,Fraud,2,Male,Rural,1125492,1
+Gujarat,2020,Murder,5,Female,Semi-Urban,706510,1
+Delhi,2023,Cyber Crime,5,Child,Urban,1396699,0
+Rajasthan,2022,Cyber Crime,5,Female,Urban,715483,1
+Delhi,2020,Cyber Crime,4,Female,Urban,918058,0
+Maharashtra,2023,Domestic Violence,1,Child,Rural,518928,1
+Karnataka,2023,Kidnapping,2,Child,Urban,920612,0
+Rajasthan,2024,Drug Offense,1,Child,Semi-Urban,1097753,1
+Rajasthan,2020,Cyber Crime,1,Female,Rural,1376479,0
+Tamil Nadu,2020,Theft,5,Male,Urban,208128,0
+Odisha,2022,Assault,5,Female,Urban,1180877,0
+Rajasthan,2021,Domestic Violence,4,Child,Semi-Urban,454251,1
+Kerala,2022,Drug Offense,1,Female,Rural,411343,1
+Odisha,2025,Drug Offense,3,Child,Semi-Urban,899404,1
+Gujarat,2022,Assault,3,Child,Semi-Urban,1138614,1
+Haryana,2021,Theft,3,Female,Semi-Urban,1096838,0
+Karnataka,2020,Assault,1,Child,Semi-Urban,784488,0
+Uttar Pradesh,2020,Murder,5,Female,Semi-Urban,923858,0
+Odisha,2023,Kidnapping,4,Child,Urban,1261985,0
+Uttar Pradesh,2023,Theft,3,Senior Citizen,Urban,332762,1
+Delhi,2025,Burglary,2,Female,Urban,493400,1
+Delhi,2024,Drug Offense,1,Male,Rural,1679580,0
+Rajasthan,2024,Robbery,3,Senior Citizen,Semi-Urban,1047093,1
+Rajasthan,2024,Murder,2,Child,Rural,1215382,1
+Uttar Pradesh,2024,Drug Offense,1,Senior Citizen,Semi-Urban,1359584,1
+Rajasthan,2022,Theft,1,Child,Urban,1124981,0
+Karnataka,2021,Theft,4,Female,Rural,1789657,1
+Maharashtra,2021,Robbery,1,Child,Semi-Urban,146081,1
+Odisha,2022,Robbery,1,Senior Citizen,Urban,455577,1
+Tamil Nadu,2024,Murder,3,Female,Semi-Urban,1353886,0
+Haryana,2021,Domestic Violence,4,Male,Urban,412991,0
+Gujarat,2022,Cyber Crime,5,Child,Semi-Urban,561135,0
+Uttar Pradesh,2020,Drug Offense,3,Senior Citizen,Urban,1283360,1
+Delhi,2023,Cyber Crime,5,Female,Semi-Urban,1616695,1
+Karnataka,2023,Fraud,4,Senior Citizen,Rural,1949409,0
+Karnataka,2024,Fraud,2,Female,Semi-Urban,1349603,1
+Haryana,2020,Domestic Violence,1,Female,Urban,1354706,0
+Rajasthan,2020,Fraud,5,Female,Semi-Urban,467408,1
+Odisha,2020,Domestic Violence,1,Senior Citizen,Urban,803158,0
+Delhi,2021,Kidnapping,1,Senior Citizen,Semi-Urban,1100395,1
+Delhi,2020,Theft,1,Senior Citizen,Rural,1500045,0
+Haryana,2023,Fraud,3,Male,Urban,1579190,1
+Maharashtra,2021,Kidnapping,4,Female,Rural,762767,1
+Uttar Pradesh,2022,Kidnapping,2,Child,Urban,1594334,0
+Karnataka,2021,Kidnapping,3,Senior Citizen,Urban,1809966,0
+Karnataka,2021,Robbery,4,Male,Urban,131906,1
+Gujarat,2021,Robbery,3,Senior Citizen,Urban,642813,1
+Delhi,2022,Domestic Violence,5,Senior Citizen,Semi-Urban,855268,1
+Tamil Nadu,2024,Theft,2,Child,Urban,1957562,1
+Haryana,2024,Theft,4,Male,Urban,818906,0
+Odisha,2020,Burglary,4,Female,Rural,651143,0
+Haryana,2025,Murder,2,Female,Urban,856671,0
+Maharashtra,2020,Theft,5,Child,Semi-Urban,929472,0
+Rajasthan,2020,Kidnapping,3,Child,Urban,1693187,0
+Rajasthan,2024,Fraud,3,Female,Rural,838156,0
+Tamil Nadu,2022,Fraud,5,Male,Semi-Urban,1231168,1
+Tamil Nadu,2020,Theft,1,Female,Rural,169428,0
+Kerala,2022,Kidnapping,5,Female,Rural,315227,0
+Odisha,2024,Fraud,4,Female,Urban,951305,0
+Karnataka,2025,Assault,3,Child,Urban,1560077,0
+Gujarat,2025,Assault,4,Senior Citizen,Rural,624958,1
+Maharashtra,2020,Assault,5,Child,Urban,548978,1
+Maharashtra,2021,Burglary,5,Senior Citizen,Urban,1073236,1
+Tamil Nadu,2022,Kidnapping,5,Male,Semi-Urban,594102,1
+Karnataka,2023,Assault,3,Child,Semi-Urban,181840,0
+Haryana,2021,Murder,1,Senior Citizen,Urban,896802,1
+Uttar Pradesh,2022,Assault,1,Female,Urban,1648680,1
+Kerala,2025,Robbery,5,Female,Rural,1856488,0
+Tamil Nadu,2024,Burglary,3,Child,Urban,1829394,1
+Karnataka,2021,Murder,4,Female,Semi-Urban,493490,1
+Delhi,2022,Fraud,5,Female,Urban,510413,0
+Uttar Pradesh,2023,Kidnapping,1,Female,Rural,1336504,0
+Delhi,2025,Assault,1,Female,Semi-Urban,365952,1
+Odisha,2021,Cyber Crime,3,Female,Semi-Urban,100471,0
+Uttar Pradesh,2024,Drug Offense,2,Senior Citizen,Semi-Urban,1011116,0
+Gujarat,2022,Drug Offense,1,Female,Urban,1945450,1
+Uttar Pradesh,2020,Assault,4,Female,Rural,1166867,0
+Odisha,2025,Theft,3,Male,Urban,1205341,1
+Kerala,2025,Drug Offense,5,Senior Citizen,Rural,1827259,0
+Tamil Nadu,2024,Domestic Violence,2,Senior Citizen,Rural,901339,0
+Kerala,2023,Kidnapping,4,Male,Rural,1399172,0
+Maharashtra,2021,Drug Offense,3,Female,Rural,1382411,0
+Maharashtra,2023,Drug Offense,5,Child,Semi-Urban,948036,1
+Karnataka,2022,Burglary,3,Female,Urban,750528,1
+Haryana,2021,Drug Offense,3,Female,Rural,186406,1
+Odisha,2025,Kidnapping,5,Male,Semi-Urban,1030351,1
+Kerala,2021,Burglary,5,Senior Citizen,Semi-Urban,544500,0
+Rajasthan,2021,Burglary,4,Senior Citizen,Semi-Urban,408768,1
+Delhi,2024,Drug Offense,1,Female,Rural,1267350,0
+Maharashtra,2020,Robbery,3,Female,Urban,763612,1
+Karnataka,2020,Domestic Violence,1,Child,Semi-Urban,1499377,1
+Haryana,2021,Assault,1,Child,Urban,1652642,0
+Delhi,2025,Burglary,5,Male,Semi-Urban,1154439,0
+Maharashtra,2020,Kidnapping,2,Child,Rural,616959,1
+Odisha,2022,Drug Offense,3,Child,Semi-Urban,1791131,1
+Maharashtra,2022,Murder,5,Senior Citizen,Semi-Urban,342832,1
+Odisha,2023,Cyber Crime,2,Senior Citizen,Semi-Urban,1492906,1
+Karnataka,2023,Assault,3,Female,Urban,708799,0
+Haryana,2024,Kidnapping,2,Female,Semi-Urban,926984,1
+Rajasthan,2023,Drug Offense,2,Child,Semi-Urban,380933,1
+Uttar Pradesh,2022,Cyber Crime,2,Child,Semi-Urban,513123,0
+Karnataka,2020,Drug Offense,1,Male,Semi-Urban,363664,1
+Delhi,2024,Cyber Crime,4,Female,Urban,714691,0
+Karnataka,2025,Robbery,1,Senior Citizen,Urban,926184,0
+Maharashtra,2025,Theft,5,Male,Rural,906763,0
+Tamil Nadu,2023,Burglary,3,Female,Rural,847889,1
+Gujarat,2020,Burglary,3,Male,Urban,1672106,1
+Gujarat,2022,Kidnapping,5,Child,Urban,1207593,1
+Odisha,2022,Burglary,4,Female,Rural,1523770,1
+Maharashtra,2025,Cyber Crime,2,Senior Citizen,Semi-Urban,124043,1
+Odisha,2020,Kidnapping,4,Senior Citizen,Rural,811033,1
+Uttar Pradesh,2021,Murder,5,Child,Urban,1826470,0
+Delhi,2020,Theft,5,Male,Urban,294347,1
+Odisha,2025,Murder,2,Male,Rural,1236692,1
+Karnataka,2022,Robbery,5,Male,Semi-Urban,1975578,1
+Maharashtra,2020,Murder,3,Male,Urban,1174578,1
+Karnataka,2025,Assault,1,Male,Rural,1694518,1
+Haryana,2020,Theft,3,Senior Citizen,Rural,1241225,0
+Odisha,2025,Fraud,2,Female,Semi-Urban,1831476,0
+Delhi,2020,Assault,1,Senior Citizen,Rural,1483527,0
+Kerala,2021,Fraud,1,Female,Rural,242385,0
+Odisha,2022,Robbery,2,Male,Rural,1924262,0
+Kerala,2021,Robbery,1,Senior Citizen,Rural,508179,1
+Maharashtra,2024,Murder,3,Male,Urban,689569,1
+Maharashtra,2022,Burglary,4,Senior Citizen,Rural,340851,1
+Tamil Nadu,2021,Murder,4,Male,Urban,522708,0
+Maharashtra,2024,Kidnapping,4,Senior Citizen,Rural,1931110,0
+Karnataka,2025,Murder,5,Child,Semi-Urban,1111609,1
+Karnataka,2020,Fraud,2,Female,Urban,709771,1
+Karnataka,2022,Assault,2,Female,Semi-Urban,1651883,1
+Kerala,2021,Fraud,1,Male,Rural,1851398,0
+Kerala,2024,Cyber Crime,5,Female,Semi-Urban,1619951,0
+Odisha,2021,Murder,3,Senior Citizen,Rural,1085791,0
+Gujarat,2020,Theft,5,Child,Urban,828970,0
+Haryana,2025,Kidnapping,4,Senior Citizen,Rural,602369,1
+Odisha,2021,Assault,2,Senior Citizen,Rural,1954745,1
+Maharashtra,2024,Murder,2,Male,Semi-Urban,1602993,1
+Kerala,2024,Cyber Crime,4,Senior Citizen,Rural,1361747,0
+Kerala,2021,Domestic Violence,5,Senior Citizen,Semi-Urban,1160388,1
+Gujarat,2020,Domestic Violence,3,Male,Urban,299046,1
+Gujarat,2023,Theft,5,Senior Citizen,Rural,662414,0
+Gujarat,2024,Cyber Crime,5,Female,Semi-Urban,976907,0
+Karnataka,2025,Assault,4,Senior Citizen,Rural,1220312,1
+Kerala,2023,Murder,4,Child,Urban,636533,1
+Kerala,2020,Assault,3,Child,Semi-Urban,851160,0
+Odisha,2024,Fraud,5,Female,Urban,1606977,0
+Rajasthan,2023,Burglary,5,Male,Rural,567998,0
+Odisha,2024,Fraud,1,Senior Citizen,Urban,1337098,0
+Gujarat,2022,Domestic Violence,5,Female,Rural,658503,1
+Tamil Nadu,2022,Robbery,5,Female,Rural,1371197,0
+Haryana,2022,Domestic Violence,2,Child,Semi-Urban,1178637,1
+Karnataka,2020,Robbery,2,Senior Citizen,Urban,1494656,0
+Uttar Pradesh,2025,Domestic Violence,2,Male,Semi-Urban,1333692,0
+Haryana,2020,Cyber Crime,4,Child,Rural,653933,0
+Maharashtra,2021,Fraud,5,Female,Rural,984538,1
+Uttar Pradesh,2022,Theft,3,Male,Semi-Urban,348825,1
+Odisha,2021,Theft,5,Male,Rural,1348960,0
+Tamil Nadu,2021,Domestic Violence,5,Female,Semi-Urban,1147161,1
+Haryana,2020,Drug Offense,5,Female,Rural,1697455,1
+Rajasthan,2022,Murder,2,Child,Urban,1927232,1
+Kerala,2025,Murder,3,Female,Semi-Urban,1983671,1
+Gujarat,2022,Drug Offense,3,Senior Citizen,Urban,451940,1
+Maharashtra,2024,Assault,2,Senior Citizen,Semi-Urban,1121838,1
+Haryana,2025,Murder,2,Male,Rural,1694350,1
+Maharashtra,2020,Cyber Crime,2,Female,Urban,822505,0
+Haryana,2020,Burglary,2,Child,Semi-Urban,1689841,0
+Rajasthan,2024,Burglary,3,Male,Semi-Urban,1911733,1
+Karnataka,2025,Domestic Violence,2,Child,Urban,1542551,0
+Haryana,2022,Murder,5,Male,Semi-Urban,1390625,0
+Tamil Nadu,2024,Theft,3,Male,Rural,1183196,0
+Odisha,2020,Burglary,4,Female,Semi-Urban,318098,0
+Kerala,2022,Domestic Violence,3,Child,Rural,417660,1
+Karnataka,2021,Burglary,4,Senior Citizen,Urban,1316606,1
+Maharashtra,2022,Drug Offense,5,Female,Urban,1968889,0
+Haryana,2024,Drug Offense,3,Male,Semi-Urban,692521,0
+Kerala,2022,Fraud,4,Male,Urban,1405585,0
+Delhi,2024,Robbery,5,Female,Rural,926309,1
+Uttar Pradesh,2024,Domestic Violence,5,Senior Citizen,Semi-Urban,1547018,1
+Uttar Pradesh,2020,Burglary,4,Child,Semi-Urban,1611000,1
+Tamil Nadu,2025,Theft,4,Child,Rural,1033988,1
+Karnataka,2020,Kidnapping,3,Male,Semi-Urban,447714,1
+Maharashtra,2024,Assault,1,Male,Rural,1309466,0
+Kerala,2022,Kidnapping,4,Child,Urban,1923146,1
+Haryana,2021,Domestic Violence,5,Male,Semi-Urban,1820535,1
+Gujarat,2022,Burglary,1,Child,Rural,1797623,1
+Delhi,2025,Burglary,2,Male,Urban,1136906,1
+Rajasthan,2025,Cyber Crime,5,Child,Semi-Urban,630261,1
+Gujarat,2022,Murder,4,Senior Citizen,Rural,1109319,1
+Gujarat,2023,Burglary,5,Senior Citizen,Urban,802329,1
+Haryana,2022,Burglary,4,Female,Urban,647299,1
+Uttar Pradesh,2020,Burglary,5,Senior Citizen,Rural,155639,1
+Maharashtra,2025,Domestic Violence,3,Male,Semi-Urban,377747,0
+Odisha,2025,Domestic Violence,5,Male,Urban,652086,1
+Uttar Pradesh,2022,Murder,2,Senior Citizen,Rural,1531660,1
+Delhi,2020,Kidnapping,2,Child,Semi-Urban,1790108,0
+Maharashtra,2021,Theft,3,Female,Urban,1207766,1
+Tamil Nadu,2025,Fraud,3,Female,Urban,1734880,1
+Haryana,2023,Robbery,3,Male,Semi-Urban,165672,0
+Delhi,2024,Theft,4,Child,Rural,1808725,0
+Karnataka,2020,Cyber Crime,4,Senior Citizen,Urban,1887998,0
+Maharashtra,2023,Domestic Violence,4,Child,Urban,1025691,1
+Rajasthan,2025,Drug Offense,2,Male,Rural,539829,0
+Uttar Pradesh,2023,Kidnapping,2,Male,Rural,1500942,0
+Tamil Nadu,2022,Burglary,2,Male,Rural,1723318,0
+Maharashtra,2024,Assault,1,Senior Citizen,Rural,1663402,1
+Uttar Pradesh,2025,Kidnapping,1,Child,Semi-Urban,1219332,1
+Tamil Nadu,2022,Drug Offense,3,Female,Urban,1112802,0
+Uttar Pradesh,2022,Murder,2,Senior Citizen,Rural,547547,1
+Gujarat,2021,Murder,5,Female,Semi-Urban,859242,1
+Maharashtra,2024,Drug Offense,3,Male,Urban,645847,1
+Uttar Pradesh,2025,Drug Offense,5,Senior Citizen,Rural,1121462,0
+Odisha,2020,Murder,2,Female,Rural,1388062,0
+Gujarat,2021,Fraud,3,Senior Citizen,Semi-Urban,380430,1
+Odisha,2025,Domestic Violence,3,Senior Citizen,Rural,1750703,0
+Odisha,2024,Murder,4,Child,Semi-Urban,433824,0
+Kerala,2024,Domestic Violence,4,Male,Rural,1144091,0
+Odisha,2024,Drug Offense,5,Female,Rural,1743805,0
+Odisha,2024,Murder,3,Female,Rural,961613,1
+Uttar Pradesh,2024,Cyber Crime,5,Male,Urban,1942262,0
+Karnataka,2022,Assault,5,Male,Rural,672045,0
+Rajasthan,2024,Murder,2,Child,Rural,1976302,0
+Odisha,2024,Robbery,2,Male,Urban,201408,1
+Rajasthan,2022,Assault,3,Senior Citizen,Semi-Urban,852641,1
+Karnataka,2023,Burglary,1,Female,Semi-Urban,396712,1
+Karnataka,2022,Robbery,5,Senior Citizen,Rural,198899,1
+Kerala,2020,Theft,1,Female,Rural,626014,0
+Maharashtra,2021,Domestic Violence,3,Male,Rural,768284,1
+Tamil Nadu,2022,Drug Offense,3,Senior Citizen,Rural,125306,0
+Rajasthan,2020,Burglary,2,Senior Citizen,Urban,1177025,0
+Rajasthan,2020,Theft,3,Female,Semi-Urban,386853,1
+Karnataka,2021,Fraud,2,Female,Urban,614269,0
+Tamil Nadu,2023,Assault,5,Male,Rural,1000053,1
+Odisha,2021,Kidnapping,3,Female,Semi-Urban,1004344,0
+Gujarat,2021,Murder,4,Senior Citizen,Rural,1017186,0
+Delhi,2024,Cyber Crime,4,Senior Citizen,Semi-Urban,906949,1
+Maharashtra,2020,Burglary,5,Male,Rural,1020154,0
+Karnataka,2025,Murder,1,Male,Urban,1213776,0
+Haryana,2024,Drug Offense,5,Female,Rural,1435639,1
+Karnataka,2021,Kidnapping,1,Senior Citizen,Semi-Urban,265886,0
+Odisha,2020,Murder,5,Child,Rural,1857972,0
+Odisha,2020,Domestic Violence,3,Female,Urban,962268,1
+Gujarat,2022,Drug Offense,1,Senior Citizen,Semi-Urban,650864,0
+Delhi,2021,Drug Offense,1,Male,Urban,571357,0
+Maharashtra,2020,Burglary,2,Child,Rural,1769721,1
+Tamil Nadu,2022,Burglary,5,Senior Citizen,Urban,498675,0
+Tamil Nadu,2022,Murder,2,Child,Urban,1531258,1
+Kerala,2023,Murder,5,Male,Rural,1597527,1
+Kerala,2022,Robbery,2,Senior Citizen,Rural,699852,0
+Odisha,2022,Fraud,4,Child,Urban,1715728,0
+Odisha,2021,Kidnapping,1,Female,Rural,1145063,0
+Gujarat,2022,Burglary,4,Male,Urban,1306302,1
+Delhi,2021,Murder,1,Child,Rural,1378323,1
+Delhi,2022,Assault,3,Senior Citizen,Rural,835879,1
+Maharashtra,2022,Robbery,4,Senior Citizen,Semi-Urban,742993,1
+Gujarat,2024,Fraud,1,Female,Rural,783214,1
+Gujarat,2024,Murder,4,Male,Urban,969332,1
+Kerala,2023,Murder,1,Female,Urban,923543,0
+Gujarat,2021,Fraud,3,Child,Rural,923664,1
+Gujarat,2024,Fraud,4,Child,Urban,1131318,0
+Gujarat,2021,Kidnapping,5,Male,Urban,557950,0
+Karnataka,2021,Theft,1,Male,Rural,188616,1
+Haryana,2025,Murder,2,Child,Rural,692925,0
+Gujarat,2024,Domestic Violence,1,Child,Urban,1061239,1
+Kerala,2023,Cyber Crime,1,Senior Citizen,Rural,577255,0
+Uttar Pradesh,2021,Robbery,2,Male,Rural,559851,1
+Karnataka,2023,Assault,1,Male,Rural,1532196,1
+Haryana,2024,Domestic Violence,3,Senior Citizen,Urban,1213648,0
+Karnataka,2020,Kidnapping,4,Male,Semi-Urban,774938,1
+Maharashtra,2024,Robbery,2,Child,Urban,392953,0
+Maharashtra,2025,Drug Offense,4,Senior Citizen,Urban,762513,0
+Tamil Nadu,2022,Kidnapping,5,Male,Urban,784511,0
+Maharashtra,2024,Burglary,5,Senior Citizen,Semi-Urban,1811484,1
+Gujarat,2021,Domestic Violence,5,Female,Urban,1016018,1
+Karnataka,2022,Robbery,4,Male,Urban,1820057,1
+Maharashtra,2024,Theft,5,Female,Urban,1899224,1
+Haryana,2022,Domestic Violence,3,Senior Citizen,Semi-Urban,1516875,0
+Rajasthan,2024,Assault,3,Child,Urban,1499029,0
+Maharashtra,2025,Fraud,4,Senior Citizen,Rural,1124631,0
+Delhi,2020,Assault,5,Male,Urban,959854,1
+Odisha,2020,Kidnapping,2,Male,Urban,1310566,0
+Karnataka,2021,Cyber Crime,4,Senior Citizen,Semi-Urban,1573924,1
+Tamil Nadu,2025,Drug Offense,3,Child,Semi-Urban,176926,1
+Odisha,2024,Robbery,5,Child,Semi-Urban,1755320,0
+Rajasthan,2025,Burglary,1,Female,Semi-Urban,1252697,1
+Delhi,2022,Kidnapping,4,Female,Urban,195576,0
+Odisha,2022,Kidnapping,1,Male,Rural,1587142,1
+Haryana,2021,Drug Offense,3,Senior Citizen,Urban,126344,1
+Gujarat,2024,Domestic Violence,4,Child,Semi-Urban,1179181,1
+Kerala,2022,Cyber Crime,2,Female,Urban,1986166,1
+Maharashtra,2021,Drug Offense,2,Child,Rural,356655,0
+Maharashtra,2022,Kidnapping,1,Child,Semi-Urban,644205,0
+Karnataka,2020,Murder,5,Child,Rural,1382359,1
+Delhi,2023,Theft,4,Female,Rural,1629495,1
+Gujarat,2023,Murder,5,Male,Rural,1783817,0
+Maharashtra,2023,Kidnapping,5,Female,Semi-Urban,350072,0
+Delhi,2025,Robbery,5,Child,Urban,1922865,0
+Rajasthan,2025,Drug Offense,4,Female,Urban,583975,0
+Gujarat,2022,Cyber Crime,5,Child,Semi-Urban,276562,0
+Karnataka,2025,Drug Offense,1,Senior Citizen,Semi-Urban,754967,0
+Tamil Nadu,2025,Fraud,2,Senior Citizen,Urban,288216,0
+Haryana,2023,Domestic Violence,5,Male,Semi-Urban,1801481,0
+Kerala,2020,Robbery,3,Senior Citizen,Rural,1406653,0
+Odisha,2022,Theft,5,Female,Urban,768883,1
+Rajasthan,2020,Assault,4,Female,Semi-Urban,578908,0
+Odisha,2020,Kidnapping,2,Senior Citizen,Urban,1686033,1
+Haryana,2024,Burglary,1,Female,Semi-Urban,776853,1
+Kerala,2020,Theft,3,Child,Semi-Urban,1105248,0
+Rajasthan,2020,Fraud,2,Male,Semi-Urban,787133,1
+Delhi,2022,Assault,3,Female,Urban,1217805,1
+Haryana,2023,Domestic Violence,4,Female,Urban,1338146,1
+Rajasthan,2023,Cyber Crime,2,Child,Urban,1926319,1
+Tamil Nadu,2022,Theft,3,Male,Urban,276171,1
+Haryana,2025,Kidnapping,2,Female,Semi-Urban,796709,0
+Gujarat,2025,Robbery,2,Male,Semi-Urban,418847,0
+Maharashtra,2024,Drug Offense,4,Male,Semi-Urban,1085881,1
+Delhi,2024,Kidnapping,5,Child,Urban,1124530,1
+Maharashtra,2025,Robbery,1,Female,Urban,188321,1
+Haryana,2023,Domestic Violence,3,Child,Urban,1125551,0
+Odisha,2021,Murder,2,Female,Semi-Urban,742485,0
+Haryana,2023,Theft,1,Child,Rural,384877,0
